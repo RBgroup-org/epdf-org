@@ -40,10 +40,9 @@
     <!-- Required by Maven Central: license block -->
     <licenses>
         <license>
-            <name>ePDF Engine License</name>
+            <name>Apache License, Version 2.0</name>
             <url>https://github.com/RBgroup-org/epdf-org/blob/main/LICENSE</url>
             <distribution>repo</distribution>
-            <comments>A permissive, MIT-like custom license with additional zero-dependency, clean-room, and attribution terms. See LICENSE file for full text.</comments>
         </license>
     </licenses>
 
@@ -101,7 +100,7 @@
                             <Automatic-Module-Name>com.epdfengine.rb.org</Automatic-Module-Name>
                             <Implementation-Vendor>Rupesh Borse (ePDF Engine)</Implementation-Vendor>
                             <Implementation-Title>ePDF Engine (epdf-org)</Implementation-Title>
-                            <License>ePDF Engine License (permissive, custom)</License>
+                            <License>Apache-2.0</License>
                         </manifestEntries>
                     </archive>
                 </configuration>

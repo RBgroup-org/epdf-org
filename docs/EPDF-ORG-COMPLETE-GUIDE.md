@@ -8,7 +8,7 @@
 - **Package root:** `com.epdfengine.rb.org`
 - **Runtime:** Java 21 (records, sealed types, virtual threads, ZGC-friendly)
 - **Packaging:** a single jar, **zero third-party dependencies**
-- **License:** the permissive *ePDF Engine License* (use in commercial/closed
+- **License:** the *Apache License 2.0* (use in commercial/closed
   products; **not** AGPL/GPL). Original clean-room work.
 
 ---

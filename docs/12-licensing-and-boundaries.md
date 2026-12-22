@@ -8,7 +8,7 @@ flowchart TB
       direction TB
       O1[Zero third-party dependencies]
       O2[No cryptography]
-      O3[Permissive open-source ePDF Engine License]
+      O3[Permissive open-source Apache-2.0]
       O4[Rendering, manipulation, accessibility, optimization]
     end
     subgraph GLOBAL[epdf-global]
@@ -24,7 +24,7 @@ flowchart TB
 |---|---|---|
 | Third-party libs | **None** (self-contained) | **Permissive only** (BouncyCastle, Adobe CMaps); never copyleft |
 | Encryption/signing | **Excluded** (SPI only) | Provided |
-| License | Permissive OSS (ePDF Engine License) | Permissive OSS (+ third-party notices, e.g. BouncyCastle) |
+| License | Permissive OSS (Apache-2.0) | Permissive OSS (+ third-party notices, e.g. BouncyCastle) |
 | Audience | Organisation-internal, strict compliance | Broader product needs |
 
 ## 12.2 Why crypto is excluded from epdf-org
@@ -75,7 +75,7 @@ Rules for every contribution:
 ## 12.5 Distribution
 
 - Single artifact `com.epdfengine.rb.org:epdf-org`.
-- `LICENSE` + manifest entries declare the proprietary license and zero-dependency
+- `LICENSE` + manifest entries declare the Apache-2.0 license and zero-dependency
   status.
 - `epdf-global` depends on `epdf-org` and adds its crypto adapters — the boundary
   is a normal Maven dependency plus SPI wiring, never a code merge.
