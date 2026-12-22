@@ -10,7 +10,7 @@ read / merge / optimize / redact / tag existing PDFs. All original clean‑room 
 ![java](https://img.shields.io/badge/Java-21-orange)
 ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![jar](https://img.shields.io/badge/jar-~560%20KB-8b5cf6)
-![license](https://img.shields.io/badge/license-permissive%20OSS-0ea5e9)
+![license](https://img.shields.io/badge/license-Apache%202.0-0ea5e9)
 
 </div>
 
@@ -453,9 +453,9 @@ Build-Jdk-Spec:         21
 
 ## Open source — fork & modify
 
-Released under the permissive **ePDF Engine License** (see [LICENSE](LICENSE)):
-use, copy, **modify**, merge, publish, distribute, sublicense and **sell** — in
-commercial or closed‑source products — as long as the notice is retained.
+Released under the **Apache License 2.0** (see [LICENSE](LICENSE)): use, copy,
+**modify**, distribute and **sell**, in commercial or closed‑source products, subject
+to the license conditions.
 
 - **Fork it** and adapt the engine to your needs — extra CSS, custom barcodes, a
   bespoke layout pass — it's your codebase to shape.
@@ -490,7 +490,7 @@ we're **happy to grow the contributor community** around epdf.
 **Ground rules (so the jar stays clean):**
 
 - **Clean‑room, zero third‑party / copyleft code** — inbound = outbound under the
-  permissive [ePDF Engine License](LICENSE). Do **not** paste code from iText, PDFBox
+  [Apache License 2.0](LICENSE). Do **not** paste code from iText, PDFBox
   or any other library.
 - **Pure JDK, Java 21** — no runtime dependencies added.
 - **Add a test** in the in‑house harness (`src/test`, no JUnit) for any fix/feature,
@@ -527,7 +527,7 @@ modes, concurrency, security, architecture), then:
 
 <div align="center">
 
-**Author: Rupesh Borse** · © 2026 Rupesh Borse · ePDF Engine License (permissive OSS)
+**Author: Rupesh Borse** · © 2026 Rupesh Borse · Apache License 2.0
 Original clean‑room work — no third‑party or copyleft code · cryptography intentionally out of scope (SPI hook only)
 
 </div>

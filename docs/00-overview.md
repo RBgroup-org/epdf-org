@@ -20,7 +20,7 @@
 |---|---|---|
 | C1 | **No third-party code or libraries** (even OSS) | Everything from the PDF/Unicode/W3C/ICC specs, original implementation |
 | C2 | **Single JAR, single Maven module** | Users add one dependency, call one facade |
-| C3 | **Permissive open-source (ePDF Engine License)** | No copyleft contamination; anyone may use/modify/redistribute with attribution; contributions welcome |
+| C3 | **Permissive open-source (Apache-2.0)** | No copyleft contamination; anyone may use/modify/redistribute with attribution; contributions welcome |
 | C4 | **No cryptography in epdf-org** | Encryption/signing excluded; SPI hooks only; provided by `epdf-global` |
 | C5 | **Package root `com.epdfengine.rb.org`** | Stable public namespace |
 | C6 | **No bundled fonts** | User supplies fonts (files, `@font-face`, CSS font APIs); multi-font, multilingual |
